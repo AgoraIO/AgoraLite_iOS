@@ -16,23 +16,23 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AgoraRtcKit",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.7.0/AgoraRtcKit.xcframework.zip",
-            checksum: "ac83cd6fc204d2c7adf3b54af32b5d7f26f39ee2070446e049e2c4907ab7aba0"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/AgoraRtcKit.xcframework.zip",
+            checksum: "e73b9b48d7eee63fffd833e18027bcbfff55ffaeeac311d31c2e85ef02a8f9e1"
         ),
         .binaryTarget(
             name: "Agoraffmpeg",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.7.0/Agoraffmpeg.xcframework.zip",
-            checksum: "28ff42ef9cada3d4482622f4dba33f6d69a41abe84f1eecdd5c4d601e0c683aa"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/Agoraffmpeg.xcframework.zip",
+            checksum: "f5645fc1389a4722d4f5acb0a35af28615372b04c37e4e665726ed0cf634e0c8"
         ),
         .binaryTarget(
             name: "AgoraSoundTouch",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.7.0/AgoraSoundTouch.xcframework.zip",
-            checksum: "aa2b7e17fb0919eb7de78e7578ac660458477c615a12c498085b53dac931e83f"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/AgoraSoundTouch.xcframework.zip",
+            checksum: "fe222f0c9d4f4e0828109f702b0c891ea1015ccfbfa6f42db795392d744bd4df"
         ),
         .binaryTarget(
             name: "video_dec",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.7.0/video_dec.xcframework.zip",
-            checksum: "6c3a7d25ceb8dd8aaa2dd1877e50255c49d655e6c34a052490e378d853e30ccd"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/video_dec.xcframework.zip",
+            checksum: "784bd47c566c976a0a79ac6828873aca78bf095c615fabcfdd1e1e4b7e223bf8"
         ),
         .target(
             name: "AgoraInfra_iOS",
