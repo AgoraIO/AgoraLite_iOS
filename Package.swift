@@ -11,28 +11,28 @@ let package = Package(
         .library(name: "RtcBasic", targets: ["AgoraRtcKit", "Agoraffmpeg", "AgoraSoundTouch", "video_dec", "AgoraInfra_iOS"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/AgoraIO/AgoraInfra_iOS.git", .exact("1.3.16"))
+        .package(url: "https://github.com/AgoraIO/AgoraInfra_iOS.git", .exact("1.3.5"))
     ],
     targets: [
         .binaryTarget(
             name: "AgoraRtcKit",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/AgoraRtcKit.xcframework.zip",
-            checksum: "e73b9b48d7eee63fffd833e18027bcbfff55ffaeeac311d31c2e85ef02a8f9e1"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.6.4-lite.2/AgoraRtcKit.xcframework.zip",
+            checksum: "cfc9c25f486fe616c8b61da53fd179331539f2230f9698f2e61b210e715c9408"
         ),
         .binaryTarget(
             name: "Agoraffmpeg",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/Agoraffmpeg.xcframework.zip",
-            checksum: "f5645fc1389a4722d4f5acb0a35af28615372b04c37e4e665726ed0cf634e0c8"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.6.4-lite.2/Agoraffmpeg.xcframework.zip",
+            checksum: "68732d5ca45644ebfac3f822336bba29e5c39ae759c6280f139c83d4c182f89e"
         ),
         .binaryTarget(
             name: "AgoraSoundTouch",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/AgoraSoundTouch.xcframework.zip",
-            checksum: "fe222f0c9d4f4e0828109f702b0c891ea1015ccfbfa6f42db795392d744bd4df"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.6.4-lite.2/AgoraSoundTouch.xcframework.zip",
+            checksum: "573d510a32d41e666b52e7ba60eb2a3f181fbbea869cf53099302b09f20ebbe7"
         ),
         .binaryTarget(
             name: "video_dec",
-            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.5.3-lite.9/video_dec.xcframework.zip",
-            checksum: "784bd47c566c976a0a79ac6828873aca78bf095c615fabcfdd1e1e4b7e223bf8"
+            url: "https://download.agora.io/swiftpm/AgoraLite_iOS/4.6.4-lite.2/video_dec.xcframework.zip",
+            checksum: "b4198ad6f63e07d8a1b3ec48c26c07915300128e872762cf3e6375f07046425f"
         ),
         .target(
             name: "AgoraInfra_iOS",
